@@ -109,13 +109,13 @@ El protocolo docente adjunto (Práctica 3) propone 125 mL como volumen aproximad
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Equipo de trabajo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio de Microbiología; describe cualquier fase que no hayas realizado personalmente]
-- **Nombre o código del medio preparado:** [Completa]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha real de realización:** 14/10/2026
+- **Grupo:** 2º LCB
+- **Equipo de trabajo, si procede:** Diana Casas Canchado y Pablo Molano Sánchez
+- **Rol o tarea principal que realizaste:** 
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio de Microbiología
+- **Nombre o código del medio preparado:**
 - **Volumen previsto:** `125 mL` de Agar nutritivo; el protocolo docente estima unas seis placas. Registra el volumen y número realmente obtenidos, si procede.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -126,13 +126,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Vidrio de reloj, espátula, probeta, varilla y material de dispensación realmente utilizado] |
-| Equipos | [Balanza, placa calefactora/agitación, autoclave y zona autorizada realmente utilizados; «No aplica» si procede] |
-| Reactivos/materiales | [Agar nutritivo en polvo, agua destilada previamente calentada, recipiente autoclavable, seis placas estériles, etiquetas y EPI realmente utilizados] |
+| Instrumental | Vidrio de reloj, espátula, probeta, varilla y material de dispensación realmente utilizado |
+| Equipos | Balanza, placa calefactora/agitación, autoclave y zona autorizada realmente utilizados |
+| Reactivos/materiales | Agar nutritivo en polvo, agua destilada previamente calentada, recipiente autoclavable, seis placas estériles, etiquetas y EPI realmente utilizados |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel de filtro | asimilables a los urbanos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -142,9 +142,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Transcribe la dosificación del fabricante (g/L) y calcula: g/L × 0,125 L = g de polvo. Anota fuente, operación y masa; registra por separado el agua indicada, sin inventar la dosis.] |
-| Configuración de equipos (si procede) | [Identifica balanza, calentamiento/agitación y autoclave; anota solo parámetros reales y el ciclo autorizado. No uses valores del protocolo adjunto sin confirmación local.] |
-| Características del producto o resultado final | [Describe volumen preparado (objetivo: 125 mL), placas obtenidas (referencia: unas seis), aspecto, gelificación, identificación, origen de datos y controles pendientes.] |
+| Cálculos (si procede) | Transcribe la dosificación del fabricante (g/L) y calcula: 23 g/L × 0,125 L = 2,88 g de polvo. |
+| Configuración de equipos (si procede) | autoclave 121 ºC / 1 hora |
+| Características del producto o resultado final | volumen preparado 125 mL, placas obtenidas seis, aspecto de color ámbar claro , gelificación tras enfriarse, identificación con fecha de elaboración, medio de cultivo y nombre y apellidos de los miembros del grupo |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -152,7 +152,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 1 — Pesada y transferencia del medio desecado
 
-![Pesada y transferencia del medio desecado](../assets/P09/pesada_o_preparacion_de_componentes_01.jpg)
+![Pesada y transferencia del medio desecado] <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/9815ffde-57f4-4a83-a0aa-d9999231d99d" />
+
 
 - **Pie de foto:** [Qué se observa: lectura de balanza, Agar nutritivo en polvo, vidrio de reloj o transferencia al recipiente]
 - **Dato de trazabilidad o calidad que demuestra:** [Completa]
@@ -160,7 +161,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 2 — Calentamiento del medio tras la mezcla
 
-![Calentamiento del medio tras la mezcla](../assets/P09/calentamiento_del_medio_tras_la_mezcla_02.jpg)
+![Calentamiento del medio tras la mezcla] <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/95498f7f-6ae6-4918-9cba-dd2b8caecdad" />
+
 
 - **Pie de foto:** [Recipiente con el medio mezclado durante el calentamiento hasta ebullición]
 - **Control o decisión técnica que demuestra:** [Disolución del agar y desaparición de grumos; indica el equipo utilizado]
@@ -168,7 +170,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 3 — Recipiente dentro del autoclave
 
-![Botella o matraz con el medio en el interior del autoclave](../assets/P09/recipiente_en_el_autoclave_03.jpg)
+![Botella o matraz con el medio en el interior del autoclave] <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/1b635e43-b92e-462e-9ff8-6cc978c52e7a" />
+
 
 - **Pie de foto:** [Botella o matraz autoclavable con el medio, colocado dentro del autoclave antes del ciclo]
 - **Dato de trazabilidad o seguridad que demuestra:** [Identificación del recipiente y acondicionamiento para esterilización; no fotografíes el equipo abierto durante el ciclo]
@@ -176,7 +179,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 4 — Dispensación aséptica en placas
 
-![Incorporación aséptica del medio esterilizado a las placas](../assets/P09/dispensacion_aseptica_en_placas_04.jpg)
+![Incorporación aséptica del medio esterilizado a las placas] <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/b1eafcee-6cda-4afc-a7a2-01e021eb8917" />
+
 
 - **Pie de foto:** [La imagen debe mostrar cómo se incorpora a las placas el medio tras su esterilización, de manera aséptica]
 - **Zona autorizada y control aplicado:** [Cabina de seguridad biológica o entorno de la llama; explica la técnica aséptica observada]
@@ -184,7 +188,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 5 — Placas finales etiquetadas o control de calidad
 
-![Placas finales etiquetadas o control de calidad](../assets/P09/placas_finales_etiquetadas_o_control_de_calidad_05.jpg)
+![Placas finales etiquetadas o control de calidad] <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/2cfd4b40-30a4-4e39-9d78-0bbc2df4e1a0" />
+
 
 - **Pie de foto:** [Aspecto, grosor, rotulado o control de las placas]
 - **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita tu conclusión]
@@ -194,19 +199,19 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta si las placas obtenidas cumplen los criterios de fórmula, gelificación, homogeneidad, dispensación, identificación y control previstos. Explica qué evidencia sostiene esa valoración, qué resultado debe mantenerse pendiente hasta completar el control de esterilidad y por qué una placa aparentemente correcta no garantiza por sí sola su aptitud para uso posterior.
 
-[Escribe aquí tu interpretación técnica.]
+Si, las placas cumplen con todos los requisitos, para completar la comprobación, podemos hacer una siembra y ver si crece algo
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento y el medio obtenido permiten considerar alcanzado el objetivo de preparar 125 mL de Agar nutritivo en placa? Justifica tu valoración relacionándola con el resultado y señala cualquier limitación que condicione su uso.
 
-[Escribe aquí tu conclusión.]
+Consideramos el objetivo de preparar 125 mL de medio de agar nutritivo, si cuando estamos rellenando las placas, no nos sobra ni nos hace falta medio.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -214,19 +219,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión sobre la fórmula, el agente gelificante o la dispensación consideras más crítica para obtener placas de calidad y cómo comprobaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+ Echar bien los cálculos, porque si los echamos mal. nos puede hacer falta o sobrar, nosotros comprobamos que habíamos hecho los 125 mL, cuando no nos sobró nada de medio de cultivo
 
 2. **Interpretación:** ¿Cómo interpretas la presencia de condensación excesiva en la tapa de las placas tras su solidificación, y qué impacto negativo puede tener en el momento de realizar una siembra por extensión o estría?
 
-   [Respuesta del alumnado]
+ Considero que se ha creado una condensación excesiva, cuando el medio realizado estaba demasiado caliente, lo que ha podido o podrá provocar, que los microorganismos cultivados no crezcan correctamente
 
 3. **Conclusiones:** ¿Qué datos mínimos de trazabilidad deben figurar obligatoriamente en el etiquetado de cada placa (o paquete de placas) para garantizar su correcta identificación y control de calidad a largo plazo?
 
-   [Respuesta del alumnado]
+  la fecha de elaboración y empaquetado
 
 4. **Aprendizaje y transferencia:** ¿De qué manera la destreza adquirida en el manejo estéril durante el vertido de placas influirá en la precisión de tus futuras técnicas de inoculación y siembra?
 
-   [Respuesta del alumnado]
+Si no se ha hecho la placa con suficiente medio de cultivo, al realizarse siembras, puede no haber suficiente para hacer un cultivo de microorganismos
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
