@@ -1,3 +1,4 @@
+100 %
 ---
 title: "P08 — Recuperación de cultivos liofilizados"
 practice_id: P08
