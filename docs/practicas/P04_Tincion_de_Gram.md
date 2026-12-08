@@ -97,14 +97,14 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real con colonia autorizada / alternativa docente; describe cuál]
-- **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
-- **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha real de realización:** 25/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Realicé toda la práctica en su totalidad
+- **Modalidad realmente realizada:** Ejecución real con colonia autorizada 
+- **Código de cepa y colonia asignada:** Bacillus procedente de una siembra en medio de agar nutritivo
+- **Kit de Gram utilizado:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -114,13 +114,15 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
-| Equipos | [Microscopio y objetivo; mechero Bunsen solo si está autorizado] |
-| Reactivos/materiales | [Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos] |
+| Instrumental | Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro |
+| Equipos | Microscopio y objetivo 4x, 10x, 40x y 100x; mechero Bunsen solo si está autorizado |
+| Reactivos/materiales | Colonia, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel de filtro | asimilables a los urbanos |
+| Papel absorbente| asimilable a los urbanos  |
+| portaobjetos    | cortopunzante             |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -130,9 +132,9 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No previstos para la tinción; escribe «No aplica» salvo que las condiciones autorizadas requieran alguno] |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | Microscopio, objetivos usados 4x, 10x, 40x, 100x, aceite de inmersión  |
+| Características del producto o resultado final |colonia de bacillus |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -140,7 +142,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ### Imagen 1 — Colonia didáctica asignada
 
-**Archivo previsto:** `../assets/P04/colonia_didactica_asignada_01.jpg`
+**Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/1930e417-aa3d-4df8-b9ec-347f49a18b80" />
+
 
 ![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
 
@@ -149,7 +152,7 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ### Imagen 2 — Preparación del frotis
 
-**Archivo previsto:** `../assets/P04/preparacion_frotis_desde_colonia_02.jpg`
+**Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/17c7c23d-dba3-4737-bd53-603821d3c01a" />
 
 ![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
 
@@ -158,7 +161,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ### Imagen 3 — Aplicación de colorantes y mordiente
 
-**Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
+**Archivo previsto:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/dd57b743-baeb-4e87-b8db-5806850c5832" /> 
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/3bf11126-d594-466c-ae47-e1191d8d11ed" />
 
 ![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
 
@@ -167,7 +171,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ### Imagen 4 — Decoloración y contraste
 
-**Archivo previsto:** `../assets/P04/decoloracion_y_safranina_04.jpg`
+**Archivo previsto:** <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/cbac845a-2d6d-4aa3-b293-56f2595cb3d9" />
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/b91cfc07-bc6b-48b9-87ae-db123f83a683" />
 
 ![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
 
@@ -176,7 +181,7 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ### Imagen 5 — Campo microscópico de la preparación teñida a 40x
 
-**Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
+**Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/39bf2009-6b00-4cc9-928b-be2699177cd6" />
 
 ![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
 
@@ -185,7 +190,7 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
-**Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
+**Archivo previsto:** <img width="918" height="2040" alt="image" src="https://github.com/user-attachments/assets/59a76be6-b5df-47f2-9846-b12e2474ca9f" />
 
 ![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
 
@@ -196,19 +201,19 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 
-[Escribe aquí tu interpretación técnica.]
+Morfología alargada, disposición en colonias y reacción tintorial azul. Los controles permitren aceptar la práctica, si hubiera existido una sobrecoloración o decoloración insuficiente, habria visto alteración en los resultados, ya que no se habrían visto correctamente los bacillus.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
 
-[Escribe aquí tu conclusión.]
+Ha visto una tinción correcta, lo que ha permitido visualizar correctamente la preparación al microscopio
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -216,20 +221,30 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué paso de la secuencia de Gram consideras más determinante para no alterar la reacción tintorial y cómo verificaste que se controló adecuadamente?
 
-   [Respuesta del alumnado]
+   Aplicar la cantidad justa de colorantes en la preparación
 
 **2. Interpretación — Sobre la edad del cultivo:** ¿De qué manera la edad o el estado fisiológico de la colonia empleada puede modificar la respuesta tintorial esperada en bacterias Gram positivas?
 
-   [Respuesta del alumnado]
+   Si es una muestra muy antigua, puede no haber suficientes bacillus 
 
 **3. Conclusiones — Sobre el alcance diagnóstico:** Más allá de orientar el grupo tintorial y la morfología, ¿qué información crítica sobre la cepa no puede obtenerse mediante esta técnica y qué pruebas posteriores requeriría?
 
-   [Respuesta del alumnado]
+  Más allá de orientar el grupo tintorial (Grampositivo) y la morfología bacilar, la tinción de Gram no permite determinar: La especie exacta ni diferenciar especies patógenas de comensales o contaminantes ambientales dentro del género.Factores de virulencia o toxigenicidad (p. ej., producción de toxinas eméticas/diarreicas o cápsula).El perfil metabólico/bioquímico ni la sensibilidad o resistencia a antimicrobianos (antibiograma).
+
+  Pruebas posteriores necesarias:
+
+Cultivo en medios selectivos/diferenciales (como agar sangre o agar MYP) y observación de colonias/hemólisis.
+Tinciones específicas complementarias si procede (p. ej., tinción de endosporas tipo Wirtz-Conklin o tinción de cápsula).
+Pruebas bioquímicas / galerías o sistemas automatizados, MALDI-TOF MS, pruebas moleculares (PCR/secuenciación) y pruebas de sensibilidad antimicrobiana.
 
 **4. Aprendizaje y transferencia — Sobre otras técnicas:** De las habilidades desarrolladas al preparar el frotis y controlar tiempos críticos en Gram, ¿cuáles consideras directamente transferibles a otras tinciones diferenciales (como Ziehl-Neelsen)?
 
-   [Respuesta del alumnado]
-
+  Las competencias adquiridas en Gram son directamente transferibles a tinciones diferenciales como Ziehl-Neelsen (bacilos ácido-alcohol resistentes, BAAR):   
+  
+  Preparación y fijación del frotis: lograr una extensión homogénea y de densidad adecuada (ni tan espesa que impida decolorar ni tan escasa que dificulte localizar campos) y fijar correctamente sin destruir la morfología celular.
+  Control riguroso de tiempos y pasos críticos: respetar los tiempos de exposición y lavado de cada reactivo, prestando especial atención al paso de decoloración (en Ziehl-Neelsen, alcohol-ácido) para no provocar falsos positivos ni falsos negativos.
+  Uso de controles y rigor en la lectura microscópica: validar siempre con controles positivos y negativos, observar con objetivo de inmersión (100x) y registrar morfología, disposición y reacción tintorial de forma objetiva.
+  
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
