@@ -147,7 +147,8 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ### Imagen 1 — Preparación segura
 
-![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
+![Preparación segura] <img width="2040" height="918" alt="IMG-20261104-WA0006" src="https://github.com/user-attachments/assets/fe549a40-a731-4d96-815e-f9d33c755558" />
+
 
 - **Pie de foto:** [Qué se observa: EPI, puesto desinfectado, placa etiquetada o material dispuesto]
 - **Control de seguridad o trazabilidad que demuestra:** [Completa]
@@ -155,7 +156,8 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ### Imagen 2 — Patrón de siembra
 
-![Patrón de siembra](../assets/P10/patron_de_siembra_o_demostracion_02.jpg)
+![Patrón de siembra] <img width="1500" height="2000" alt="IMG-20261104-WA0004" src="https://github.com/user-attachments/assets/c69efce7-8dfc-49a2-9e79-4704e94b1610" />
+
 
 - **Pie de foto:** [Qué se observa durante la estría]
 - **Decisión técnica asociada:** [Completa]
@@ -163,7 +165,8 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ### Imagen 3 — Lectura macroscópica
 
-![Lectura macroscópica](../assets/P10/lectura_macroscopica_o_resultado_docente_03.jpg)
+![Lectura macroscópica] <img width="1080" height="1920" alt="IMG-20261105-WA0001" src="https://github.com/user-attachments/assets/02284e3d-8362-4b6b-b908-d4a74a9eaa63" />
+
 
 - **Pie de foto:** [Patrón, aspecto general o resultado que se interpreta]
 - **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita la conclusión]
