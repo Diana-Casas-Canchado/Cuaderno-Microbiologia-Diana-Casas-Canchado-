@@ -263,20 +263,20 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo A tras la incubación indicada.]<br>
+**Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/41f26a34-84f8-4b2d-89e7-7856649bbf66" />
+
 **Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
 **Qué demuestra y qué no permite concluir:** [Escribe aquí]
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo B tras la incubación indicada.]<br>
+**Evidencia:** No se obtuvieron resultados
 **Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
 **Qué demuestra y qué no permite concluir:** [Escribe aquí]
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo C tras la incubación indicada.]<br>
-**Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
+**Evidencia:** No se obtuvieron resultados
 **Qué demuestra y qué no permite concluir:** [Escribe aquí]
 
 ---
@@ -301,7 +301,7 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+Al haber obtenido únicamente resultados en el tubo A, no se pueden comparar con el crecimiento de los tubos B y C, como conclusión podemos obtener, que puede que únicamente se haya hecho bien la siembra del tubo A
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
@@ -313,7 +313,7 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+Únicamente hemos alcanzado el objetivo en el tubo A, por lo que deberíamos repetir las siembras de los tubos B y C para alcanzar todos los objetivos
 
 ---
 
@@ -327,15 +327,15 @@ Redacta una interpretación breve y fundamentada:
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
-   [Respuesta]
+   En este caso, únicamente hemos obtenido resultados de la siembra del tubo A
 
 **3. Conclusiones — Evaluación de la destreza motriz y el control del instrumental.** A partir de tu desempeño real al manipular el asa y el hilo recto en los tres tubos, ¿qué evidencia física en el agar (ausencia de desgarros, canal único centrado y profundidad controlada sin tocar el fondo) te permite concluir que has dominado las tres trayectorias mecánicas de inoculación?
 
-   [Respuesta]
+   Habría que repetir las tres siembras para hacer una comparación 
 
 **4. Aprendizaje y transferencia — Aplicación a medios bioquímicos diferenciales.** La técnica combinada de picadura y estría (tubo C) es la base de medios como el agar TSI o KIA. ¿Cómo te ayudará el dominio de esta doble trayectoria a evitar falsos positivos o lecturas erróneas cuando evalúes fermentaciones o producción de gases en el futuro?
 
-   [Respuesta]
+   No lo sé, al no haber obtenido resultados
 
 ---
 
