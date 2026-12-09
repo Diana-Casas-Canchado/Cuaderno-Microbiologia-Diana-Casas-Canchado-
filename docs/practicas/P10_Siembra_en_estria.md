@@ -104,14 +104,14 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de ejecución:** [dd/mm/aaaa]
-- **Fecha de lectura, si procede:** [dd/mm/aaaa / pendiente / no aplicaba]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada; indica si fue individual o por parejas]
-- **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha de ejecución:** 04/11/2026
+- **Fecha de lectura, si procede:**  no aplicaba
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Diana Casas Canchado y Pablo Molano Sánchez
+- **Rol o tarea principal que realizaste:** 
+- **Modalidad realmente realizada:** Ejecución real supervisada por parejas
+- **Código autorizado del cultivo de trabajo de P08 y de la placa:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -173,19 +173,19 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No|
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
-[Escribe aquí tu interpretación técnica.]
+En el crecimiento se observan pequeñas colonias aisladas ubicadas de los puntos iniciales donde se comenzó la estría
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+Si, se alcanzó el objetivo, ya que hemos obtenido un cultivo tras realizar la siembra, indicando que hemos realizado la estría correctamenmte
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -197,15 +197,15 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **2. Interpretación.** Si aparecen colonias con morfologías claramente distintas a lo largo de las estrías, ¿qué evidencia visual te ayudaría a discernir si el cultivo líquido original era mixto o si hubo una contaminación ambiental durante la apertura de la placa?
 
-[Respuesta del alumnado]
+la distribución de las colonias y su morfología
 
 **3. Conclusiones.** Basándote en la presencia, cantidad y separación de las colonias aisladas, ¿qué puedes concluir de forma definitiva sobre la viabilidad y la concentración del cultivo líquido de partida?
 
-[Respuesta del alumnado]
+Que el cultivo es de un único microorganismo
 
 **4. Aprendizaje y transferencia.** Si tuvieras que redactar el Procedimiento Normalizado de Trabajo (PNT) para enseñar esta siembra continua a un técnico recién contratado, ¿qué «vicio» procedimental o error de postura destacarías como el más urgente de prevenir desde el primer intento?
 
-[Respuesta del alumnado]
+La técnica de realizar la estría, ya que no puede hacer mucha presión porque se rompería el medio de cultivo
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
