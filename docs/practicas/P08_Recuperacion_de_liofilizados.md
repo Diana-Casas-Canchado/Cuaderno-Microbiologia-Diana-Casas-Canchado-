@@ -226,13 +226,13 @@ Sin crecimiento en los tubos
 
 Interpreta la trazabilidad y el resultado del tubo de BHI a partir de los registros y controles disponibles. Distingue crecimiento observado, viabilidad confirmada y pureza; explica cómo una desviación, ausencia de crecimiento o dato no disponible cambia la decisión profesional.
 
-[Escribe aquí tu interpretación técnica.]
+La recuperación de una cepa liofilizada requiere mantener la trazabilidad desde la verificación inicial del vial hasta la lectura final tras la incubación a 37 ºC durante 24/48 horas en caldo BHI de P07. Es necesario distinguir tres conceptos que no equivalen entre sí: el **crecimiento observado** (por ejemplo, turbidez en el caldo), la **viabilidad confirmada** (capacidad real de las células recuperadas para multiplicarse y subcultivarse de forma activa) y la **pureza** (ausencia de microorganismos contaminantes, que no puede afirmarse solo por el aspecto del medio líquido y exige controles posteriores).
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento seguido y el resultado obtenido permitieron alcanzar el objetivo de recuperar la cepa en BHI líquido? Si aplicaste B, valora además si el remanente puede considerarse una reserva fiable. Justifica ambas valoraciones.
 
-[Escribe aquí tu conclusión.]
+Al haberse aplicado la ruta B, el remanente conservado en la ampolla reabierta dentro de un tubo secundario no puede considerarse una reserva fiable ni estéril por sí sola, ya que no se restituye el sellado ni el vacío original de fábrica y requiere comprobación posterior de esterilidad y viabilidad.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -240,19 +240,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué verificaste antes de abrir la ampolla y por qué debe comprobarse que el BHI de P07 es adecuado para esa cepa? Si aplicaste B, ¿cómo evitaste contaminar o dispersar el polvo?
 
-   [Respuesta del alumnado]
+Antes de abrir la ampolla se verificaron la identidad de la cepa (*E. coli*), la trazabilidad y el estado del material, el caldo BHI de 8 mL preparado en P07 y las condiciones de trabajo y seguridad bajo supervisión docente. Comprobar que el BHI de P07 es adecuado evita utilizar un medio incompatible con los requerimientos nutricionales o fisiológicos de la cepa, lo que podría dificultar o impedir su recuperación. 
 
 2. **Interpretación:** ¿Qué evidencias permiten valorar crecimiento, viabilidad y pureza, y qué limitación tiene observar solo el aspecto del caldo?
 
-   [Respuesta del alumnado]
+  El crecimiento puede evidenciarse mediante turbidez u otros cambios observables tras la incubación a 37 ºC (24/48 h), pero la viabilidad y la pureza requieren comprobar la multiplicación efectiva (por ejemplo, mediante subcultivos y controles adecuados según protocolo) y descartar contaminaciones. Observar únicamente el aspecto del caldo tiene la limitación de que la turbidez no distingue entre cultivo puro y cultivo contaminado, ni confirma por sí sola viabilidad celular ni identidad microbiana, y la ausencia de turbidez visible tampoco permite concluir inviabilidad sin respetar los tiempos previstos o descartar factores técnicos.
 
 3. **Conclusiones:** ¿Qué decisión profesional tomarías con el resultado y los controles disponibles: continuar, repetir, detener o escalar? Explica el criterio aplicado.
 
-   [Respuesta del alumnado]
+ Repetir, ya que no nos ha crecido nada y puede que hayamos cometido algún error al realizar la práctica
 
 4. **Aprendizaje y transferencia:** ¿Qué principio de trazabilidad o bioseguridad aplicarás cuando trabajes con material conservado, medios de cultivo o resultados de identificación en prácticas posteriores?
 
-   [Respuesta del alumnado]
+Aplicaré una trazabilidad estricta en cada etapa —registrando identificación de la cepa/muestra, lote o referencia, medio utilizado, fecha, condiciones de incubación y resultados sin contradicciones— junto con las normas de bioseguridad y técnica aséptica: trabajar bajo contención y supervisión autorizadas, evitar aerosoles o manipulación insegura de vidrio, no asumir pureza ni viabilidad sin control y gestionar cada residuo por su vía reglamentaria.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
