@@ -166,7 +166,8 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 1 — Verificación previa y trazabilidad
 
-![Verificación previa y trazabilidad de la cepa, sin datos identificables](../assets/P08/verificacion_y_trazabilidad_01.jpg)
+![Verificación previa y trazabilidad de la cepa, sin datos identificables] <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/b39c685a-3dd5-471b-9625-0721370b142a" />
+
 
 - **Pie de foto:** [Verificación de integridad, identificación y registro, sin mostrar códigos sensibles]
 - **Modalidad de la evidencia:** [Ejecución real / demostración parcial]
@@ -174,7 +175,8 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 2 — Material preparado: BHI de P07
 
-![Tubo de caldo BHI preparado en P07 y material dispuesto antes de la práctica](../assets/P08/bhi_p07_y_material_02.jpg)
+![Tubo de caldo BHI preparado en P07 y material dispuesto antes de la práctica] <img width="2000" height="1500" alt="image" src="https://github.com/user-attachments/assets/5ad03431-3398-4a28-9128-4facd3676239" />
+
 
 - **Pie de foto:** [Tubo de BHI de P07 y material dispuesto antes de abrir la ampolla]
 - **Control de seguridad asociado:** [Verificación previa del medio y del puesto]
@@ -182,7 +184,8 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 3 — Preparación del área de trabajo
 
-![Área de trabajo y sistema de contención preparados según el protocolo local](../assets/P08/area_de_trabajo_preparada_03.jpg)
+![Área de trabajo y sistema de contención preparados según el protocolo local] <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/05779b1d-121e-4633-947d-36aaa0e43a9c" />
+
 
 - **Pie de foto:** [Sistema de contención y EPI, sin mostrar manipulación si la fotografía no está autorizada]
 - **Control de seguridad asociado:** [Completa]
@@ -198,7 +201,8 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 5 — Tubo inoculado y entrada a incubación
 
-![Tubo de BHI inoculado, cerrado e identificado sin datos sensibles](../assets/P08/tubo_inoculado_05.jpg)
+![Tubo de BHI inoculado, cerrado e identificado sin datos sensibles] <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/e4518a2b-ea00-4207-86d8-5ae06178f72b" />
+
 
 - **Pie de foto:** [Estado del tubo tras transferir la suspensión y antes de incubarlo]
 - **Parámetros de incubación:** [Referencia al registro, sin inventar valores]
@@ -206,7 +210,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 6 — Lectura del resultado
 
-![Registro de lectura del tubo y controles autorizados](../assets/P08/lectura_y_controles_06.jpg)
+Sin crecimiento en los tubos
 
 - **Pie de foto:** [Hallazgo observado y controles disponibles; no atribuyas pureza por aspecto]
 - **Relación con la interpretación:** [Explica qué permite concluir y qué queda pendiente]
