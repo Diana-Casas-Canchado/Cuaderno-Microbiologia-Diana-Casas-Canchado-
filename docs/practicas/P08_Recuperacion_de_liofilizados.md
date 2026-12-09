@@ -139,8 +139,8 @@ Enumera los recursos reales: incluye el tubo de BHI de 8 mL de P07 y el material
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Asa de siembra, placa de petri sin medio, pipeta pasteur |
-| Equipos | Mechero bunsen |
+| Instrumental | Asa de siembra, placa de petri sin medio, pipeta pasteur, pinzas quirúrgicas |
+| Equipos | Mechero bunsen, estufa de cultivo |
 | Reactivos/materiales | Tubo con medio de cultivo, cepa de E. coli |
 
 | Residuo previsto | Tipo |
@@ -157,8 +157,8 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | No procede |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Configuración de equipos (si procede) | Estufa a 37ºC, cultivar durante 24/48 horas |
+| Características del producto o resultado final | Crecimiento de la E. coli en el medio en tubo |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -216,7 +216,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
