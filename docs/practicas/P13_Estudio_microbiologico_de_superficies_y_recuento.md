@@ -113,14 +113,14 @@ Valores límite recomendados (EU, 2008; AEMPS, 2009; OMS, 2011; PIC/S, 2014). Pa
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de la toma de muestras:** [dd/mm/aaaa]
-- **Fecha de la lectura final:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja o equipo de trabajo, si procede:** [Indica los nombres o escribe «Trabajo individual»]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio docente; describe cualquier fase que no hayas realizado personalmente]
-- **Superficies muestreadas y momento de la toma:** [Indica cada superficie y si la toma fue antes o después de la limpieza]
+- **Nombre y apellidos:** Diana Casas Canchado
+- **Fecha de la toma de muestras:** 16/12/2026
+- **Fecha de la lectura final:** 17/12/2026
+- **Grupo:** 2ºLCB
+- **Pareja o equipo de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Elaboré la placa, tomé la muestra e hice el conteo
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio docente
+- **Superficies muestreadas y momento de la toma:** Banco de la calle, frente al centro, tomada antes de la limpieza
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -130,13 +130,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Placa de Rodac |
+| Equipos | Incubadora |
+| Reactivos/materiales | No aplica |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| No aplica |  |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -198,7 +198,7 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  |  |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
